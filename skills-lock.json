@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "skills": {
+    "caveman": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/caveman/SKILL.md",
+      "computedHash": "24801f1e2f064bf0c54f63adb2aba44bef0b9be80b95c79582c33f4b1dbf4157"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f"
+    },
+    "frontend-design": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c"
+    },
+    "git-naming": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/git-naming/SKILL.md",
+      "computedHash": "16c3662d1320b3e4949064658d3c0d314d4134794390c4a7719978b3584d353b"
+    },
+    "grill-me": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/grill-me/SKILL.md",
+      "computedHash": "ae5af68feccb5e86b50179641598729295d079bf35489aa745be0436252e3cd9"
+    },
+    "js-conventions": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/js-conventions/SKILL.md",
+      "computedHash": "5d10b9881fd17350c8858519c05372ab710e06fce26cc519564a29cad3a63e91"
+    },
+    "shadcn": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "computedHash": "66d3eacc48f78190f343bd90fb45f5c270da3aea86b77f0a4d4efc30d93df966"
+    },
+    "vercel-react-best-practices": {
+      "source": "IhorAbovian/skills",
+      "commit": "e2154be076bb396b8db66b364fd4948b57ca5d67",
+      "sourceType": "github",
+      "skillPath": "skills/vercel-react-best-practices/SKILL.md",
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299"
+    }
+  }
+}
