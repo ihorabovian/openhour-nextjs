@@ -502,5 +502,6 @@ export const FOOTER = {
     { title: "Company", links: ["About", "Careers", "Press", "Contact", "Instagram", "LinkedIn"] },
   ],
   legal: ["Terms", "Privacy", "Accessibility", "Cookie settings"],
+  credit: "Made by Ihor Abovian",
   disclaimer: "Concept project. Openhour is not a real company, and all names, numbers and reviews are illustrative.",
 };

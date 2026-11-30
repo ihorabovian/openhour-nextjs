@@ -54,6 +54,7 @@ export const SiteFooter = () => (
               </Link>
             ))}
             <span>© {CURRENT_YEAR} Openhour</span>
+            <span>{FOOTER.credit}</span>
           </div>
         </div>
       </div>
